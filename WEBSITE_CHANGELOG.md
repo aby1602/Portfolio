@@ -466,3 +466,6 @@ _Last documented update: 2026-10-06 19:27 AEDT_
 - Described it as an interactive research project exploring connected intersections, smart infrastructure, the 2026 **TRUST-ROAD** working model and open road-system research challenges.
 - Added tags for **Smart Infrastructure**, **Research** and **Cyber-Physical Systems**.
 - Added an **Open Project ↗** button linking to `https://aby1602.github.io/Smart_Roads/`.
+
+## 2026-12-16 19:31 AEDT — Stock Market project removed
+- Removed the **Stock Market Simulation Dashboard** project card from the portfolio Projects page.
