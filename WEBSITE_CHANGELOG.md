@@ -460,3 +460,9 @@ _Last documented update: 2026-10-06 19:27 AEDT_
 - Added a **Blog Post ↗** button beside **Open Project ↗** on the **Gym Workout Tracker** project card.
 - Linked it to the Medium article **Body Lab: A Personal Workout Tracker Built Around the Way You Actually Train**.
 - Kept the existing project name, description and live project link unchanged.
+
+## 2026-12-16 19:29 AEDT — Smart Roads project added
+- Added a new **Smart Roads** project card to the Projects page.
+- Described it as an interactive research project exploring connected intersections, smart infrastructure, the 2026 **TRUST-ROAD** working model and open road-system research challenges.
+- Added tags for **Smart Infrastructure**, **Research** and **Cyber-Physical Systems**.
+- Added an **Open Project ↗** button linking to `https://aby1602.github.io/Smart_Roads/`.
